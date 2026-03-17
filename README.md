@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Gustavo Guerra! 👋 | Olá, sou o Gustavo!
 
-<!--
-**gusguerraa/gusguerraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Software Engineering Student** at PUCPR (3rd Semester) based in Curitiba, Brazil. I'm passionate about technology and currently focusing on becoming a Full Stack Developer.
 
-Here are some ideas to get you started:
+Sou estudante de **Engenharia de Software** na PUCPR (3º Período) em Curitiba. Sou apaixonado por tecnologia e focado em me tornar um Desenvolvedor Full Stack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technologies & Tools | Tecnologias
+- **Languages:** Python, PHP, JavaScript, Java (Learning OOP)
+- **Web:** HTML5, CSS3, Bootstrap
+- **Database:** MySQL & SQL Server
+- **Tools:** Git, GitHub, VS Code
+
+### 🌍 Languages | Idiomas
+- **Portuguese:** Native (Nativo)
+- **English:** Fluent (Fluente)
+
+---
+📫 **How to reach me | Contato:** [gus.bringel@gmail.com](mailto:gus.bringel@gmail.com)
